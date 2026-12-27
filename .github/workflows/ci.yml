@@ -1,0 +1,42 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Check shell installer syntax
+        run: bash -n install.sh
+      - name: Check npm launcher syntax
+        run: |
+          node --check packages/npm-drkllm/install.mjs
+          node --check packages/npm-drkllm/bin/drk.mjs
+      - name: Run @drkllm/sdk unit tests
+        run: node --test sdk/test/sdk.test.mjs
+      - name: Verify SHA256SUMS consistency
+        run: |
+          node -e '
+            const fs = require("node:fs");
+            const sums = fs.readFileSync("SHA256SUMS.txt", "utf8").trim().split(/\r?\n/);
+            const combined = [
+              fs.readFileSync("Formula/drkllm.rb", "utf8"),
+              fs.readFileSync("Casks/drkllm-studio.rb", "utf8"),
+              fs.readFileSync("packages/npm-drkllm/install.mjs", "utf8")
+            ].join("\n");
+            for (const line of sums) {
+              const [hash, file] = line.trim().split(/\s+/);
+              if (!combined.includes(hash)) {
+                throw new Error(`Missing hash for ${file} (${hash})`);
+              }
+            }
+            console.log(`All ${sums.length} SHA-256 checksums verified in sync.`);
+          '

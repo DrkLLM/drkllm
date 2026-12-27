@@ -1,0 +1,47 @@
+{
+  "name": "drkllm",
+  "version": "2.6.7",
+  "description": "DRKLLM Code (drk) — terminal AI coding agent with single-link auth and session-bound daily free quota",
+  "license": "MIT",
+  "homepage": "https://drkllm.com/indir",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/drkllmsupport-byte/drkllm.git",
+    "directory": "packages/npm-drkllm"
+  },
+  "type": "module",
+  "bin": {
+    "drk": "bin/drk.mjs",
+    "drkcode": "bin/drk.mjs",
+    "drkllm": "bin/drk.mjs"
+  },
+  "scripts": {
+    "postinstall": "node install.mjs"
+  },
+  "files": [
+    "bin/",
+    "install.mjs",
+    "README.md"
+  ],
+  "keywords": [
+    "ai",
+    "cli",
+    "coding-agent",
+    "drkllm",
+    "tui",
+    "terminal",
+    "developer-tools"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "os": [
+    "darwin",
+    "linux",
+    "win32"
+  ],
+  "cpu": [
+    "arm64",
+    "x64"
+  ]
+}

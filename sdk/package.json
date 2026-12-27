@@ -1,0 +1,36 @@
+{
+  "name": "@drkllm/sdk",
+  "version": "2.6.7",
+  "description": "Zero-dependency ESM & TypeScript SDK for the DRKLLM AI Gateway (streaming SSE, reasoning_content, single-link device auth, session-bound quota headers).",
+  "license": "MIT",
+  "homepage": "https://drkllm.com/indir",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/drkllmsupport-byte/drkllm.git",
+    "directory": "sdk"
+  },
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.mjs"
+    }
+  },
+  "files": [
+    "src/"
+  ],
+  "scripts": {
+    "test": "node --test test/sdk.test.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "drkllm",
+    "sdk",
+    "openai-compatible",
+    "ai",
+    "streaming",
+    "sse"
+  ]
+}
