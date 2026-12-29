@@ -5,7 +5,7 @@
 <h1 align="center">DRKLLM Studio &amp; DRKLLM Code (<code>drk</code>)</h1>
 
 <p align="center">
-  <a href="https://github.com/drkllmsupport-byte/drkllm/actions/workflows/ci.yml"><img src="https://github.com/drkllmsupport-byte/drkllm/actions/workflows/ci.yml/badge.svg" alt="CI" /></a>
+  <a href="https://github.com/DrkLLM/drkllm/actions/workflows/ci.yml"><img src="https://github.com/DrkLLM/drkllm/actions/workflows/ci.yml/badge.svg" alt="CI" /></a>
   <a href="https://drkllm.com/indir"><strong>Download v2.6.7</strong></a> ·
   <a href="https://drkllm.com/downloads/releases/SHA256SUMS.txt">SHA-256 Checksums</a> ·
   <a href="https://drkllm.com/panel">Session Panel</a> ·
@@ -48,7 +48,7 @@ irm https://drkllm.com/install.ps1 | iex
 
 ### Homebrew Tap (macOS / Linux)
 ```bash
-brew tap drkllmsupport-byte/drkllm https://github.com/drkllmsupport-byte/drkllm
+brew tap DrkLLM/drkllm https://github.com/DrkLLM/drkllm
 brew install drkllm
 brew install --cask drkllm-studio
 ```
