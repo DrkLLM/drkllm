@@ -6,7 +6,7 @@
   "homepage": "https://drkllm.com/indir",
   "repository": {
     "type": "git",
-    "url": "https://github.com/drkllmsupport-byte/drkllm.git",
+    "url": "https://github.com/DrkLLM/drkllm.git",
     "directory": "packages/npm-drkllm"
   },
   "type": "module",
