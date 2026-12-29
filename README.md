@@ -26,7 +26,6 @@
 - **Single-link browser auth:** Run `drk login` or click **Sign in with Browser** in Studio. Pick which API key to bind (or create an isolated key), set allowed models, IP lock, and a USD spend cap.
 - **Deep-link launch from web:** Open any model directly on your machine with `drkllm://new-session?model=<slug>` (or click **Try on Machine** on [drkllm.com/modeller](https://drkllm.com/modeller)).
 - **Live device control:** Pause, rotate, tune limits, or disconnect any machine instantly from [drkllm.com/panel](https://drkllm.com/panel).
-- **Quiet healthy UI:** When your balance is above your configured threshold (default `\$1.00`) or daily free quota remains, the header stays calm with a subtle **Account** link.
 
 <p align="center">
   <img src="docs/assets/cli-tui-showcase.png" alt="DRKLLM Code CLI TUI" width="49%" />
@@ -130,7 +129,6 @@ shasum -a 256 -c SHA256SUMS.txt
 - **Tek link giriş:** `drk login` çalıştırın; açılan sayfada izole yeni anahtar oluşturun veya mevcut bir anahtarı seçip model izinleri, IP kilidi ve USD limitini belirleyin.
 - **Makinende Dene (Deep-Link):** [drkllm.com/modeller](https://drkllm.com/modeller) üzerindeki herhangi bir modeli `drkllm://new-session?model=<slug>` ile doğrudan uygulamanızda başlatın.
 - **Canlı cihaz kontrolü:** [drkllm.com/panel](https://drkllm.com/panel) üzerinden bağlı cihazları tek tıkla duraklatın, döndürün veya iptal edin.
-- **Sessiz hesap çubuğu:** Bakiyeniz kritik eşiğinizin (varsayılan `\$1.00`) üzerindeyken veya ücretsiz hakkınız varken kırmızı uyarı gösterilmez.
 
 ## License
 
