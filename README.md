@@ -1,44 +1,57 @@
 <p align="center">
-  <img src="docs/assets/studio-hero.png" alt="DRKLLM Studio macOS" width="100%" />
+  <img src="docs/assets/drkllm-profile-header.svg" alt="DRKLLM — Native AI Coding Studio, CLI Agent (drk), IDE Connector & LLM Gateway" width="100%" />
 </p>
 
-<h1 align="center">DRKLLM Studio, Code (<code>drk</code>) &amp; VS Code Extension</h1>
+<p align="center">
+  <a href="https://drkllm.com"><img src="https://img.shields.io/badge/Platform-drkllm.com-7C3AED?style=flat-square&amp;labelColor=09090B" alt="Platform" /></a>
+  <a href="https://github.com/DrkLLM/drkllm/releases/tag/v2.7.0"><img src="https://img.shields.io/badge/Studio_%26_CLI-v2.7.0-22D3EE?style=flat-square&amp;labelColor=09090B" alt="Studio and CLI v2.7.0" /></a>
+  <a href="https://drkllm.com/downloads/releases/drkllm-vscode-latest.vsix"><img src="https://img.shields.io/badge/VS_Code_%C2%B7_Cursor-v1.1.0-E11D48?style=flat-square&amp;labelColor=09090B" alt="VS Code and Cursor v1.1.0" /></a>
+  <a href="https://github.com/DrkLLM/drkllm/actions/workflows/ci.yml"><img src="https://github.com/DrkLLM/drkllm/actions/workflows/ci.yml/badge.svg?style=flat-square" alt="CI" /></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-10B981?style=flat-square&amp;labelColor=09090B" alt="MIT License" /></a>
+  <a href="https://x.com/drkllmcom"><img src="https://img.shields.io/badge/X-@drkllmcom-FFFFFF?style=flat-square&amp;logo=x&amp;logoColor=FFFFFF&amp;labelColor=09090B" alt="X @drkllmcom" /></a>
+  <a href="mailto:hi@drkllm.com"><img src="https://img.shields.io/badge/Contact-hi@drkllm.com-94A3B8?style=flat-square&amp;labelColor=09090B" alt="Email" /></a>
+</p>
 
 <p align="center">
-  <a href="https://github.com/DrkLLM/drkllm/actions/workflows/ci.yml"><img src="https://github.com/DrkLLM/drkllm/actions/workflows/ci.yml/badge.svg" alt="CI" /></a>
+  <a href="https://drkllm.com"><strong>Website</strong></a> ·
   <a href="https://drkllm.com/indir"><strong>Download v2.7.0</strong></a> ·
-  <a href="https://drkllm.com/downloads/releases/SHA256SUMS.txt">SHA-256 Checksums</a> ·
+  <a href="https://drkllm.com/modeller">Model Catalog (69+)</a> ·
   <a href="https://drkllm.com/panel">Session Panel</a> ·
+  <a href="https://drkllm.com/downloads/releases/SHA256SUMS.txt">SHA-256 Checksums</a> ·
   <a href="#turkce">Türkçe</a>
-</p>
-
-<p align="center">
-  <strong>Native AI Coding Studio (macOS), Terminal Agent (<code>drk</code>) &amp; VS Code / Cursor Extension — Zero Embedded Keys, Zero Telemetry, Single-Link Auth.</strong><br/>
-  <strong>Open-source SDK, installers, npm launcher, Homebrew Tap, and IDE extension source.</strong>
 </p>
 
 ---
 
-## What's New in v2.7.0
+## About DRKLLM
 
-- **Single-bundle macOS App (Apple Developer ID signed &amp; notarized):** `DRKLLM Studio.app` ships with an embedded screen &amp; voice control engine (`drk-screen-agent`) — no separate helper app, no Gatekeeper quarantine hassle.
-- **Built-in Screen &amp; Voice Control (`🎙 Ekran &amp; Ses` / `/ekran`):** Full **Türkçe / Otomatik / English** support, on-device `tr-TR` speech recognition, Turkish voice stop commands (`dur`, `durdur`, `iptal`, `vazgeç`), native macOS TCC permission prompts, and an **active-only cursor indicator** (hidden when idle).
-- **1-Click In-App Auto-Updater:** Check and install new releases directly from Studio settings.
-- **VS Code / Cursor / Windsurf Extension `v1.1.0`:** Two-way SSO with `DRKLLM Studio` &amp; `drk` CLI via `~/.config/drkllm/auth.json`, streaming sidebar chat, inline ghost-text autocomplete, and a built-in **`>_ drk` terminal agent bridge** (`Cmd+Esc` / `Ctrl+Esc`, `Cmd+Alt+K` / `Ctrl+Alt+K`).
-- **Default model:** `deepseek-v4.1-flash-1214-uncensored` with full dynamic catalog syncing from `drkllm.com`.
+**DRKLLM** builds native, zero-telemetry AI coding environments and high-throughput OpenAI-compatible inference infrastructure. Everything runs on one unified auth layer (`~/.config/drkllm/auth.json`) with **zero embedded API keys** and **server-side session control** — from a notarized macOS desktop studio with built-in voice &amp; screen control, to a single-binary terminal agent (`drk`), to a lightweight VS Code / Cursor / Windsurf connector.
 
-## Highlights (English)
+## Ecosystem &amp; Product Matrix
 
-- **Three surfaces, one engine:** **DRKLLM Studio** (native macOS desktop app with `127.0.0.1` loopback sidecar), **DRKLLM Code (`drk`)** (single-binary CLI/TUI for macOS arm64/x64, Linux x64, and Windows x64), and **DRKLLM IDE Extension `v1.1.0`** (VS Code, Cursor, Windsurf).
-- **Zero embedded API keys:** Daily free usage (**8 requests / \$0.50 compute cap per UTC day**) is enforced strictly server-side on your authenticated account session (`drkllm.com/cli-auth`). No shared pool keys ship inside binaries.
-- **Single-link browser auth:** Run `drk login` or click **Sign in with Browser** in Studio/VS Code. Pick which API key to bind (or create an isolated key), set allowed models, IP lock, and a USD spend cap.
-- **Deep-link launch from web:** Open any model directly on your machine with `drkllm://new-session?model=<slug>` (or click **Try on Machine** on [drkllm.com/modeller](https://drkllm.com/modeller)).
-- **Live device control:** Pause, rotate, tune limits, or disconnect any machine instantly from [drkllm.com/panel](https://drkllm.com/panel).
+| Surface | Version | Highlights |
+| --- | --- | --- |
+| **DRKLLM Studio** (macOS Apple Silicon) | `v2.7.0` | Apple Developer ID signed &amp; notarized `.app`, `127.0.0.1` loopback sidecar, 1-click auto-updater, and embedded **Screen &amp; Voice Control (`🎙 Ekran &amp; Ses` / `/ekran`)** with on-device `tr-TR` / `en-US` speech, Turkish voice stop words (`dur`, `durdur`, `iptal`, `vazgeç`), native macOS TCC prompts, and an **active-only cursor indicator**. |
+| **DRKLLM Code (`drk` CLI &amp; TUI)** | `v2.7.0` | Single-binary terminal coding agent for macOS (`arm64`/`x64`), Linux (`x64`), and Windows (`x64`). Streaming diffs, tool calling, reasoning blocks, and custom OpenAI-compatible endpoints (Ollama / LM Studio optional). |
+| **DRKLLM IDE Extension** (VS Code, Cursor, Windsurf) | `v1.1.0` | 43.8 KB `.vsix` with 2-way SSO via `~/.config/drkllm/auth.json`, streaming sidebar chat, **6 specialist cartridges** (`Uncensored Raw`, `Repo Surgeon`, `CyberSec Audit`, `Solidity/Web3`, `Quant`, `Shaders`), inline ghost-text autocomplete, Continue/Cline/Roo auto-sync, and built-in **`&gt;_ drk` terminal bridge** (`Cmd+Esc` / `Ctrl+Esc`). |
+| **`@drkllm/sdk` &amp; `/v1` Gateway** | `v2.7.0` | Zero-dependency ESM &amp; TypeScript SDK targeting `https://api.drkllm.com/v1`. SSE streaming, `reasoning_content`, tool calling, **1M context windows**, and **69+ uncensored &amp; specialist models** including `REA-Core`, `CyberSec-Vanguard`, `CyberMaster-Unlimited`, `ChainArchitect-Pro`, `FlagHunter-CTF`, and `DeepSeek V4.1 Flash 1214 Uncensored`. |
+
+<p align="center">
+  <img src="docs/assets/studio-hero.png" alt="DRKLLM Studio macOS" width="100%" />
+</p>
 
 <p align="center">
   <img src="docs/assets/cli-tui-showcase.png" alt="DRKLLM Code CLI TUI" width="49%" />
   <img src="docs/assets/session-security-vault.png" alt="Session-bound security vault" width="49%" />
 </p>
+
+## Zero-Trust Security Architecture
+
+- **Zero embedded API keys:** Daily free usage (**8 requests / \$0.50 compute cap per UTC day**) is enforced strictly server-side on your authenticated account session (`drkllm.com/cli-auth`) via atomic Lua reservations. No shared pool keys ship inside binaries.
+- **Single-link scoped device auth:** Run `drk login` or click **Sign in with Browser** in Studio/VS Code. Choose an isolated API key, allowed models, IP lock, and USD spend cap per device.
+- **Live session control:** Pause, rotate, tune limits, or revoke any machine instantly from [drkllm.com/panel](https://drkllm.com/panel).
+- **Zero telemetry:** No Sentry, no PostHog, no hidden phone-home traffic.
+- **Verified delivery:** Apple Developer ID notarized macOS builds and SHA-256 verified archives across every distribution channel.
 
 ## Quick Install
 
@@ -80,29 +93,25 @@ npx drkllm
 npm install -g drkllm
 ```
 
-### First Run
+### First Run &amp; Deep-Link Protocol
 ```bash
 drk login                  # opens single-link browser auth (drkllm.com/cli-auth?token=drka_...)
 drk mini -m drkllm/rea-core # launch directly with a specific model
 ```
 
-## Deep-Link Protocol
-
+Launch **DRKLLM Studio** directly into any model session from the web:
 ```text
 drkllm://new-session?model=<slug>
 ```
 
-Launches **DRKLLM Studio** directly into a new session with zero untrusted-folder confirmation prompt. When not installed, [drkllm.com/modeller](https://drkllm.com/modeller) presents an OS-aware compact installer dialog.
-
-## `@drkllm/sdk` (Zero-Dependency ESM & TypeScript)
-
+### `@drkllm/sdk` (Zero-Dependency ESM &amp; TypeScript)
 ```js
 import { DrkllmClient } from "@drkllm/sdk";
 
 const client = new DrkllmClient({ apiKey: process.env.DRKLLM_API_KEY });
 
 for await (const ev of client.streamChatCompletions({
-  model: "rea-core",
+  model: "deepseek-v4.1-flash-1214-uncensored",
   messages: [{ role: "user", content: "Audit this architecture" }]
 })) {
   if (ev.reasoning) process.stderr.write(ev.reasoning);
@@ -110,7 +119,7 @@ for await (const ev of client.streamChatCompletions({
 }
 ```
 
-## v2.7.0 & VS Code v1.1.0 Direct Downloads & SHA-256
+## v2.7.0 &amp; VS Code v1.1.0 Direct Downloads &amp; SHA-256
 
 | Package | Size | SHA-256 |
 | --- | --- | --- |
@@ -137,8 +146,8 @@ shasum -a 256 -c SHA256SUMS.txt
 - `extensions/drkllm-vscode/` — VS Code / Cursor / Windsurf extension source (`v1.1.0`)
 - `sdk/` — Zero-dependency `@drkllm/sdk` (ESM + TypeScript definitions + tests)
 - `install.sh` / `install.ps1` — Cross-platform single-line installers
-- `SHA256SUMS.txt` — Canonical v2.7.0 + VS Code v1.1.0 checksum manifest
-- `docs/assets/` — Showcase visuals and brand avatar
+- `SHA256SUMS.txt` — Canonical `v2.7.0` + VS Code `v1.1.0` checksum manifest
+- `docs/assets/` — Profile SVG header, showcase visuals &amp; brand avatar
 
 ---
 
@@ -146,13 +155,23 @@ shasum -a 256 -c SHA256SUMS.txt
 
 ## Özellikler (Türkçe)
 
-- **Tek motor, üç arayüz:** Apple Developer ID imzalı macOS **DRKLLM Studio** masaüstü uygulaması (`127.0.0.1` loopback sidecar), macOS/Linux/Windows için tek ikili **DRKLLM Code (`drk`)** terminal ajanı ve **VS Code / Cursor / Windsurf Eklentisi (`v1.1.0`)**.
-- **Dahili Ekran &amp; Ses Kontrolü (`🎙 Ekran &amp; Ses` / `/ekran`):** Ayrı yardımcı uygulama olmadan tek paket içinde Türkçe sesli komut (`tr-TR`), doğal macOS izin istemleri ve yalnızca aktifken görünen imleç göstergesi.
+- **Tek motor, üç arayüz:** Apple Developer ID imzalı ve noter onaylı macOS **DRKLLM Studio** masaüstü uygulaması (`127.0.0.1` loopback sidecar), macOS/Linux/Windows için tek ikili **DRKLLM Code (`drk`)** terminal ajanı ve **VS Code / Cursor / Windsurf Eklentisi (`v1.1.0`)**.
+- **Dahili Ekran &amp; Ses Kontrolü (`🎙 Ekran &amp; Ses` / `/ekran`):** Ayrı yardımcı uygulama olmadan tek paket içinde Türkçe (`tr-TR`) ve İngilizce sesli komut, doğal macOS izin istemleri ve yalnızca aktifken görünen imleç göstergesi.
+- **69+ sansürsüz ve uzman model:** `REA-Core`, `CyberSec-Vanguard`, `CyberMaster-Unlimited`, `ChainArchitect-Pro`, `FlagHunter-CTF` ve varsayılan `DeepSeek V4.1 Flash 1214 Uncensored`.
 - **Tek tık otomatik güncelleme:** Studio ayarlarından yeni sürümleri doğrudan indirip güncelleyin.
-- **Sıfır gömülü anahtar:** Günlük ücretsiz kullanım (**8 istek / \$0.50 UTC günlük limit**) yalnızca doğrulanmış uygulama oturumunuza bağlı olarak sunucu tarafında uygulanır.
+- **Sıfır gömülü anahtar &amp; sıfır telemetri:** Günlük ücretsiz kullanım (**8 istek / \$0.50 UTC günlük limit**) yalnızca doğrulanmış oturumunuza bağlı olarak sunucu tarafında uygulanır.
 - **Tek link giriş ve 2-yönlü SSO:** `drk login` çalıştırın veya Studio/VS Code içinden tek tıkla bağlanın; `~/.config/drkllm/auth.json` üzerinden tüm istemciler otomatik senkronize olur.
 - **Makinende Dene (Deep-Link):** [drkllm.com/modeller](https://drkllm.com/modeller) üzerindeki herhangi bir modeli `drkllm://new-session?model=<slug>` ile doğrudan uygulamanızda başlatın.
 - **Canlı cihaz kontrolü:** [drkllm.com/panel](https://drkllm.com/panel) üzerinden bağlı cihazları tek tıkla duraklatın, döndürün veya iptal edin.
+
+## Official Links &amp; Contact
+
+- **Website:** https://drkllm.com
+- **Downloads:** https://drkllm.com/indir
+- **Models (69+):** https://drkllm.com/modeller
+- **Session Panel:** https://drkllm.com/panel
+- **X (Twitter):** https://x.com/drkllmcom
+- **Email:** hi@drkllm.com
 
 ## License
 
