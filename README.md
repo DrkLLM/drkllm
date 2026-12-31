@@ -69,9 +69,8 @@ irm https://drkllm.com/install.ps1 | iex
 
 ### Homebrew Tap (macOS / Linux)
 ```bash
-brew tap DrkLLM/drkllm https://github.com/DrkLLM/drkllm
-brew install drkllm
-brew install --cask drkllm-studio
+brew install DrkLLM/tap/drkllm
+brew install --cask DrkLLM/tap/drkllm-studio
 ```
 
 ### VS Code / Cursor / Windsurf Extension (`v1.1.0`)
@@ -138,13 +137,14 @@ Verify locally:
 shasum -a 256 -c SHA256SUMS.txt
 ```
 
-## Repository Layout
+## Repositories &amp; Layout
 
-- `Formula/drkllm.rb` — Homebrew formula for `drk` CLI (`v2.7.0`)
-- `Casks/drkllm-studio.rb` — Homebrew cask for macOS `DRKLLM Studio` (`v2.7.0`)
+- [DrkLLM/drkllm](https://github.com/DrkLLM/drkllm) — Main portal, installers, SHA-256 manifest, docs &amp; Profile README
+- [DrkLLM/drkllm-vscode](https://github.com/DrkLLM/drkllm-vscode) — VS Code / Cursor / Windsurf Extension (`v1.1.0`)
+- [DrkLLM/drkllm-sdk](https://github.com/DrkLLM/drkllm-sdk) — Zero-dependency `@drkllm/sdk` (ESM + TypeScript definitions + tests)
+- [DrkLLM/homebrew-tap](https://github.com/DrkLLM/homebrew-tap) — Official Homebrew Tap (`DrkLLM/tap/drkllm` &amp; `drkllm-studio`)
 - `packages/npm-drkllm/` — SHA-256 verified npm/npx launcher (`drkllm`)
-- `extensions/drkllm-vscode/` — VS Code / Cursor / Windsurf extension source (`v1.1.0`)
-- `sdk/` — Zero-dependency `@drkllm/sdk` (ESM + TypeScript definitions + tests)
+- `extensions/drkllm-vscode/` — Monorepo copy of the IDE extension source
 - `install.sh` / `install.ps1` — Cross-platform single-line installers
 - `SHA256SUMS.txt` — Canonical `v2.7.0` + VS Code `v1.1.0` checksum manifest
 - `docs/assets/` — Profile SVG header, showcase visuals &amp; brand avatar
