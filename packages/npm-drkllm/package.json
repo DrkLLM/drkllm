@@ -1,6 +1,6 @@
 {
   "name": "drkllm",
-  "version": "2.6.7",
+  "version": "2.7.0",
   "description": "DRKLLM Code (drk) — terminal AI coding agent with single-link auth and session-bound daily free quota",
   "license": "MIT",
   "homepage": "https://drkllm.com/indir",
@@ -8,6 +8,9 @@
     "type": "git",
     "url": "https://github.com/DrkLLM/drkllm.git",
     "directory": "packages/npm-drkllm"
+  },
+  "bugs": {
+    "url": "https://github.com/DrkLLM/drkllm/issues"
   },
   "type": "module",
   "bin": {

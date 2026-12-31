@@ -1,0 +1,287 @@
+{
+  "name": "uncensored-ai-drkllm-connector",
+  "displayName": "Uncensored AI Models & Coding Agent | drkllm.com Connector",
+  "description": "1-click auth to 69+ Uncensored AI & Coding Models (Abliterated Qwen, DeepSeek, GLM, CyberSec, Solidity, Quant) — streaming sidebar chat, code edits, inline ghost-text autocomplete & Continue/Cline auto-sync.",
+  "version": "1.1.0",
+  "publisher": "drkllm",
+  "license": "MIT",
+  "icon": "media/icon.png",
+  "homepage": "https://drkllm.com",
+  "bugs": {
+    "url": "https://github.com/DrkLLM/drkllm/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/DrkLLM/drkllm"
+  },
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "AI",
+    "Chat",
+    "Programming Languages",
+    "Machine Learning"
+  ],
+  "keywords": [
+    "uncensored",
+    "uncensored ai",
+    "abliterated",
+    "unfiltered llm",
+    "coding agent",
+    "copilot",
+    "deepseek",
+    "qwen",
+    "drkllm",
+    "drkllm.com"
+  ],
+  "galleryBanner": {
+    "color": "#07080C",
+    "theme": "dark"
+  },
+  "activationEvents": [
+    "onStartupFinished",
+    "onView:drkllm.chatView",
+    "onUri"
+  ],
+  "main": "./dist/extension.js",
+  "contributes": {
+    "viewsContainers": {
+      "activitybar": [
+        {
+          "id": "drkllm-sidebar",
+          "title": "DRKLLM Uncensored AI",
+          "icon": "media/sidebar-icon.svg"
+        }
+      ]
+    },
+    "views": {
+      "drkllm-sidebar": [
+        {
+          "type": "webview",
+          "id": "drkllm.chatView",
+          "name": "Uncensored AI Chat"
+        }
+      ]
+    },
+    "commands": [
+      {
+        "command": "drkllm.signIn",
+        "title": "DRKLLM: Sign In with drkllm.com (1-Click Browser Auth)",
+        "icon": "$(sign-in)"
+      },
+      {
+        "command": "drkllm.pasteApiKey",
+        "title": "DRKLLM: Connect Existing API Key",
+        "icon": "$(key)"
+      },
+      {
+        "command": "drkllm.signOut",
+        "title": "DRKLLM: Sign Out",
+        "icon": "$(sign-out)"
+      },
+      {
+        "command": "drkllm.selectModel",
+        "title": "DRKLLM: Switch Uncensored Model",
+        "icon": "$(sparkle)"
+      },
+      {
+        "command": "drkllm.selectSpecialistMode",
+        "title": "DRKLLM: Switch Specialist Cartridge",
+        "icon": "$(circuit-board)"
+      },
+      {
+        "command": "drkllm.focusChat",
+        "title": "DRKLLM: Send Selection to Uncensored Chat",
+        "icon": "$(comment-discussion)"
+      },
+      {
+        "command": "drkllm.explainSelection",
+        "title": "DRKLLM: Explain Selected Code"
+      },
+      {
+        "command": "drkllm.refactorSelection",
+        "title": "DRKLLM: Refactor / Fix Selected Code"
+      },
+      {
+        "command": "drkllm.auditSelection",
+        "title": "DRKLLM: Security & Logic Audit Selection"
+      },
+      {
+        "command": "drkllm.toggleInlineCompletion",
+        "title": "DRKLLM: Toggle Inline Ghost-Text Autocomplete"
+      },
+      {
+        "command": "drkllm.configureExternalAgents",
+        "title": "DRKLLM: Auto-Configure Continue / Cline / Roo Code",
+        "icon": "$(plug)"
+      },
+      {
+        "command": "drkllm.openTopUp",
+        "title": "DRKLLM: Top Up Balance / Upgrade Plan",
+        "icon": "$(credit-card)"
+      },
+      {
+        "command": "drkllm.openAgentTerminal",
+        "title": "DRKLLM: Open Autonomous Terminal Agent (drk)",
+        "icon": "$(terminal)"
+      },
+      {
+        "command": "drkllm.openNewAgentTerminal",
+        "title": "DRKLLM: New Autonomous Terminal Agent (drk)",
+        "icon": "$(terminal)"
+      },
+      {
+        "command": "drkllm.sendSelectionToAgent",
+        "title": "DRKLLM: Send File / Selection (@file#L) to drk Agent",
+        "icon": "$(arrow-right)"
+      }
+    ],
+    "menus": {
+      "editor/title": [
+        {
+          "command": "drkllm.openAgentTerminal",
+          "group": "navigation"
+        }
+      ],
+      "editor/context": [
+        {
+          "command": "drkllm.focusChat",
+          "when": "editorHasSelection",
+          "group": "1_drkllm@1"
+        },
+        {
+          "command": "drkllm.explainSelection",
+          "when": "editorHasSelection",
+          "group": "1_drkllm@2"
+        },
+        {
+          "command": "drkllm.refactorSelection",
+          "when": "editorHasSelection",
+          "group": "1_drkllm@3"
+        },
+        {
+          "command": "drkllm.auditSelection",
+          "when": "editorHasSelection",
+          "group": "1_drkllm@4"
+        },
+        {
+          "command": "drkllm.sendSelectionToAgent",
+          "when": "editorTextFocus",
+          "group": "1_drkllm@5"
+        }
+      ],
+      "view/title": [
+        {
+          "command": "drkllm.openAgentTerminal",
+          "when": "view == drkllm.chatView",
+          "group": "navigation@0"
+        },
+        {
+          "command": "drkllm.selectModel",
+          "when": "view == drkllm.chatView",
+          "group": "navigation@1"
+        },
+        {
+          "command": "drkllm.configureExternalAgents",
+          "when": "view == drkllm.chatView",
+          "group": "navigation@2"
+        },
+        {
+          "command": "drkllm.openTopUp",
+          "when": "view == drkllm.chatView",
+          "group": "navigation@3"
+        }
+      ]
+    },
+    "keybindings": [
+      {
+        "command": "drkllm.focusChat",
+        "key": "ctrl+shift+l",
+        "mac": "cmd+shift+l",
+        "when": "editorTextFocus"
+      },
+      {
+        "command": "drkllm.selectModel",
+        "key": "ctrl+alt+m",
+        "mac": "cmd+alt+m"
+      },
+      {
+        "command": "drkllm.openAgentTerminal",
+        "key": "ctrl+escape",
+        "mac": "cmd+escape"
+      },
+      {
+        "command": "drkllm.openNewAgentTerminal",
+        "key": "ctrl+shift+escape",
+        "mac": "cmd+shift+escape"
+      },
+      {
+        "command": "drkllm.sendSelectionToAgent",
+        "key": "ctrl+alt+k",
+        "mac": "cmd+alt+k",
+        "when": "editorTextFocus"
+      }
+    ],
+    "configuration": {
+      "title": "DRKLLM Uncensored AI Connector",
+      "properties": {
+        "drkllm.apiBaseUrl": {
+          "type": "string",
+          "default": "https://api.drkllm.com",
+          "description": "Base URL of the DRKLLM API gateway (without /v1 suffix)."
+        },
+        "drkllm.defaultModel": {
+          "type": "string",
+          "default": "deepseek-v4.1-flash-1214-uncensored",
+          "description": "Default DRKLLM uncensored model slug for chat and code actions."
+        },
+        "drkllm.inlineCompletions.enabled": {
+          "type": "boolean",
+          "default": true,
+          "description": "Enable debounced inline ghost-text autocomplete using DRKLLM."
+        },
+        "drkllm.inlineCompletions.model": {
+          "type": "string",
+          "default": "deepseek-v4.1-flash-1214-uncensored",
+          "description": "Fast DRKLLM model slug used for inline ghost-text completions."
+        },
+        "drkllm.specialistMode": {
+          "type": "string",
+          "enum": [
+            "uncensored-raw",
+            "repo-surgeon",
+            "cybersec-audit",
+            "solidity-web3",
+            "quant-trade",
+            "gamedev-shaders"
+          ],
+          "default": "uncensored-raw",
+          "description": "Active DRKLLM specialist cartridge system prompt."
+        },
+        "drkllm.temperature": {
+          "type": "number",
+          "default": 0.4,
+          "minimum": 0,
+          "maximum": 2,
+          "description": "Default sampling temperature for DRKLLM chat completions."
+        }
+      }
+    }
+  },
+  "scripts": {
+    "check": "tsc --noEmit",
+    "build": "node esbuild.mjs",
+    "package": "vsce package --no-dependencies",
+    "publish:marketplace": "vsce publish --no-dependencies",
+    "publish:openvsx": "ovsx publish"
+  },
+  "devDependencies": {
+    "@types/node": "^20.17.19",
+    "@types/vscode": "^1.85.0",
+    "@vscode/vsce": "^3.2.2",
+    "esbuild": "^0.24.2",
+    "ovsx": "^0.10.2",
+    "typescript": "^5.7.3"
+  }
+}

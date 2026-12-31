@@ -30,7 +30,8 @@ jobs:
             const combined = [
               fs.readFileSync("Formula/drkllm.rb", "utf8"),
               fs.readFileSync("Casks/drkllm-studio.rb", "utf8"),
-              fs.readFileSync("packages/npm-drkllm/install.mjs", "utf8")
+              fs.readFileSync("packages/npm-drkllm/install.mjs", "utf8"),
+              fs.readFileSync("README.md", "utf8")
             ].join("\n");
             for (const line of sums) {
               const [hash, file] = line.trim().split(/\s+/);

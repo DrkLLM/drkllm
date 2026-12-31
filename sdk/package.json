@@ -1,6 +1,6 @@
 {
   "name": "@drkllm/sdk",
-  "version": "2.6.7",
+  "version": "2.7.0",
   "description": "Zero-dependency ESM & TypeScript SDK for the DRKLLM AI Gateway (streaming SSE, reasoning_content, single-link device auth, session-bound quota headers).",
   "license": "MIT",
   "homepage": "https://drkllm.com/indir",
