@@ -123,9 +123,9 @@ for await (const ev of client.streamChatCompletions({
 
 | Package | Size | SHA-256 |
 | --- | --- | --- |
-| [DRKLLM-Studio-darwin-arm64.dmg](https://drkllm.com/downloads/releases/DRKLLM-Studio-darwin-arm64.dmg) | 277.8 MB | `68ab61b92669d2dfc4753b3ea674b37dfa635b14c8e6969a3a6cd6259b24a3ca` |
-| [DRKLLM-Studio-darwin-arm64.zip](https://drkllm.com/downloads/releases/DRKLLM-Studio-darwin-arm64.zip) | 281.3 MB | `3d011f2223814c5a1ee88927f1bb2cdea84d0e953f83edc0c7ea6ae476b3d17a` |
-| [DRKLLM-Studio-darwin-arm64.tar.gz](https://drkllm.com/downloads/releases/DRKLLM-Studio-darwin-arm64.tar.gz) | 275.2 MB | `5cde683432877bb49e7053abb2db5763b1e34c4eda08791d01edd95883cba21f` |
+| [DRKLLM-Studio-darwin-arm64.dmg](https://drkllm.com/downloads/releases/DRKLLM-Studio-darwin-arm64.dmg) | 277.8 MB | `c991408f012085742abb2682f660d76ab086698ac9f824506f5a7c61ea7e409b` |
+| [DRKLLM-Studio-darwin-arm64.zip](https://drkllm.com/downloads/releases/DRKLLM-Studio-darwin-arm64.zip) | 281.3 MB | `f83e06243ee26c569cd02a9b19c6b5d43086cf1798df7f4704cb6adcdfb0663d` |
+| [DRKLLM-Studio-darwin-arm64.tar.gz](https://drkllm.com/downloads/releases/DRKLLM-Studio-darwin-arm64.tar.gz) | 275.1 MB | `92dff6631e882793c8213d196ae6e6680f0e963273b5e6812aa25a45306833da` |
 | [drkllm-code-darwin-arm64.tar.gz](https://drkllm.com/downloads/releases/drkllm-code-darwin-arm64.tar.gz) | 111.8 MB | `17ac8097c6e4622a7133cbffc718525357fa2b88ab65b8e7a5cb54f4daf6b4f4` |
 | [drkllm-code-darwin-x64.tar.gz](https://drkllm.com/downloads/releases/drkllm-code-darwin-x64.tar.gz) | 113.6 MB | `07db89157bc4657468a59b871d4444649ab424778b8a85a7f1f74d667b6a01d5` |
 | [drkllm-code-linux-x64.tar.gz](https://drkllm.com/downloads/releases/drkllm-code-linux-x64.tar.gz) | 127.6 MB | `91ba7977f93400d5bd82183628f45e6528697f16b33e5ff68fc54c52fc08fce1` |
