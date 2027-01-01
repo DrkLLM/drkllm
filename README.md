@@ -10,7 +10,6 @@
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-10B981?style=flat-square&amp;labelColor=09090B" alt="MIT License" /></a>
   <a href="https://x.com/drkllmcom"><img src="https://img.shields.io/badge/X-@drkllmcom-FFFFFF?style=flat-square&amp;logo=x&amp;logoColor=FFFFFF&amp;labelColor=09090B" alt="X @drkllmcom" /></a>
   <a href="https://matrix.to/#/@drkllm:matrix.org"><img src="https://img.shields.io/badge/Matrix-@drkllm:matrix.org-0DBD8B?style=flat-square&amp;logo=matrix&amp;logoColor=FFFFFF&amp;labelColor=09090B" alt="Matrix @drkllm:matrix.org" /></a>
-  <a href="https://www.linkedin.com/in/drkllm/"><img src="https://img.shields.io/badge/LinkedIn-drkllm-0A66C2?style=flat-square&amp;logo=linkedin&amp;logoColor=FFFFFF&amp;labelColor=09090B" alt="LinkedIn drkllm" /></a>
   <a href="mailto:hi@drkllm.com"><img src="https://img.shields.io/badge/Contact-hi@drkllm.com-94A3B8?style=flat-square&amp;labelColor=09090B" alt="Email" /></a>
 </p>
 
@@ -174,7 +173,6 @@ shasum -a 256 -c SHA256SUMS.txt
 - **Session Panel:** https://drkllm.com/panel
 - **X (Twitter):** https://x.com/drkllmcom
 - **Matrix:** https://matrix.to/#/@drkllm:matrix.org (`@drkllm:matrix.org`)
-- **LinkedIn:** https://www.linkedin.com/in/drkllm/
 - **Email:** hi@drkllm.com
 
 ## License
