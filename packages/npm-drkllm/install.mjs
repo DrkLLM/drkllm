@@ -6,7 +6,7 @@ import { dirname, join } from "node:path";
 import { pipeline } from "node:stream/promises";
 import { fileURLToPath } from "node:url";
 
-const VERSION = "2.7.0";
+const VERSION = "2.7.1";
 const BASE_URL = process.env.DRKLLM_DOWNLOAD_BASE || "https://drkllm.com/downloads/releases";
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const BIN_DIR = join(__dirname, ".native");
