@@ -1,6 +1,6 @@
 cask "drkllm-studio" do
-  version "2.7.1"
-  sha256 "51655a41d601278bef194b5f9f99ff1d4ebce3ce5d15c55a31c7b62f878c1dbb"
+  version "2.7.2"
+  sha256 "5703202d5c2e027f239c33d5219cd3af84b7456a74f9969758f3af3f39f219a9"
 
   url "https://drkllm.com/downloads/releases/DRKLLM-Studio-darwin-arm64.dmg"
   name "DRKLLM Studio"

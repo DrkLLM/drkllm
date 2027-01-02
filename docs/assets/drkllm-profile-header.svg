@@ -72,7 +72,7 @@
     <!-- Pill 1 -->
     <rect x="76" y="226" width="198" height="36" rx="18" fill="#7C3AED" fill-opacity="0.18" stroke="#A78BFA" stroke-opacity="0.45" />
     <circle cx="96" cy="244" r="4" fill="#A78BFA" />
-    <text x="108" y="249" fill="#F3E8FF">v2.7.1 Apple Notarized</text>
+    <text x="108" y="249" fill="#F3E8FF">v2.7.2 Apple Notarized</text>
 
     <!-- Pill 2 -->
     <rect x="288" y="226" width="248" height="36" rx="18" fill="#22D3EE" fill-opacity="0.12" stroke="#22D3EE" stroke-opacity="0.4" />

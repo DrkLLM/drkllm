@@ -6,7 +6,7 @@ import { dirname, join } from "node:path";
 import { pipeline } from "node:stream/promises";
 import { fileURLToPath } from "node:url";
 
-const VERSION = "2.7.1";
+const VERSION = "2.7.2";
 const BASE_URL = process.env.DRKLLM_DOWNLOAD_BASE || "https://drkllm.com/downloads/releases";
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const BIN_DIR = join(__dirname, ".native");
@@ -14,25 +14,25 @@ const BIN_DIR = join(__dirname, ".native");
 const TARGETS = {
   "darwin-arm64": {
     file: "drkllm-code-darwin-arm64.tar.gz",
-    sha256: "17ac8097c6e4622a7133cbffc718525357fa2b88ab65b8e7a5cb54f4daf6b4f4",
+    sha256: "f2a3fd2ea5735d3812133a0923e78795b5df56fe37762e9ab47b90fa73ba7697",
     ext: "tar.gz",
     exe: "drk"
   },
   "darwin-x64": {
     file: "drkllm-code-darwin-x64.tar.gz",
-    sha256: "07db89157bc4657468a59b871d4444649ab424778b8a85a7f1f74d667b6a01d5",
+    sha256: "a333a45cbebcffed8425974bdb5150aa8f2506d4e784c2ea1f4f81de357b3afc",
     ext: "tar.gz",
     exe: "drk"
   },
   "linux-x64": {
     file: "drkllm-code-linux-x64.tar.gz",
-    sha256: "91ba7977f93400d5bd82183628f45e6528697f16b33e5ff68fc54c52fc08fce1",
+    sha256: "fdebf20e4124948ecd7a121daa5f6edb16899ac25cc59c7684afd6da5ce38abd",
     ext: "tar.gz",
     exe: "drk"
   },
   "win32-x64": {
     file: "drkllm-code-win32-x64.zip",
-    sha256: "8628516cd1488abbdddaa9d63b7bd195550982a33fb42c5687ddb9c6586d6a37",
+    sha256: "b280c4303ec687d1fe1632f206b81963f9ccbfcbae75417ea40402ec3054957c",
     ext: "zip",
     exe: "drk.exe"
   }
