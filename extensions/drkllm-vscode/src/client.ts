@@ -8,8 +8,8 @@ import type {
   StreamCallbacks
 } from "./types";
 
-export const DEFAULT_MODEL_ID = "deepseek-v4.1-flash-1214-uncensored";
-const CLIENT_HEADER = "vscode-connector/1.1.0";
+export const DEFAULT_MODEL_ID = "deepseek-v4.1-flash-1017-uncensored";
+const CLIENT_HEADER = "drkllm-vscode";
 
 export class DrkllmApiError extends Error {
   public readonly status: number;
@@ -311,5 +311,67 @@ export class DrkllmClient {
     }
 
     return quotaHeaders;
+  }
+
+  public async listCloudBackups(apiKey: string): Promise<{ backups: Array<{ id: string; app_label: string; app_version: string; session_count: number; message_count: number; updated_at: string }> }> {
+    const res = await fetch(this.url("/v1/cloud-backups"), {
+      method: "GET",
+      headers: { Authorization: `Bearer ${apiKey}`, "X-DRKLLM-Client": CLIENT_HEADER }
+    });
+    const text = await res.text();
+    if (!res.ok) throw parseApiError(res.status, text);
+    return JSON.parse(text);
+  }
+
+  public async pullCloudBackup(apiKey: string, id: string): Promise<{
+    backup: { id: string; app_label: string; app_version: string };
+    config: Record<string, unknown>;
+    sessions: Array<{
+      external_session_id: string;
+      title: string;
+      model_slug: string;
+      messages: Array<{ id?: string; role: "user" | "assistant"; content: string; thinking?: string }>;
+    }>;
+  }> {
+    const res = await fetch(this.url(`/v1/cloud-backups/${encodeURIComponent(id)}`), {
+      method: "GET",
+      headers: { Authorization: `Bearer ${apiKey}`, "X-DRKLLM-Client": CLIENT_HEADER }
+    });
+    const text = await res.text();
+    if (!res.ok) throw parseApiError(res.status, text);
+    return JSON.parse(text);
+  }
+
+  public async pushCloudBackup(
+    apiKey: string,
+    payload: {
+      backup_key: string;
+      app_kind: string;
+      app_label: string;
+      app_version: string;
+      device_label: string;
+      config: Record<string, unknown>;
+      sessions: Array<{
+        external_session_id: string;
+        title: string;
+        model_slug: string;
+        source_client: string;
+        source_label: string;
+        messages: Array<{ id?: string; role: "user" | "assistant"; content: string; thinking?: string; modelSlug?: string }>;
+      }>;
+    }
+  ): Promise<{ ok: boolean; backup: { id: string; session_count: number; message_count: number } }> {
+    const res = await fetch(this.url("/v1/cloud-backups"), {
+      method: "POST",
+      headers: {
+        Authorization: `Bearer ${apiKey}`,
+        "Content-Type": "application/json",
+        "X-DRKLLM-Client": CLIENT_HEADER
+      },
+      body: JSON.stringify(payload)
+    });
+    const text = await res.text();
+    if (!res.ok) throw parseApiError(res.status, text);
+    return JSON.parse(text);
   }
 }

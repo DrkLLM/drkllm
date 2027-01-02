@@ -1,23 +1,23 @@
 class Drkllm < Formula
   desc "DRKLLM Code (drk) — terminal AI coding agent with session-bound free quota"
   homepage "https://drkllm.com/indir"
-  version "2.7.2"
+  version "2.7.3"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
       url "https://drkllm.com/downloads/releases/drkllm-code-darwin-arm64.tar.gz"
-      sha256 "f2a3fd2ea5735d3812133a0923e78795b5df56fe37762e9ab47b90fa73ba7697"
+      sha256 "40769a4373b68dfa3dd173c72a872feff6523f481dfdc7d38f7c0311479b7f10"
     else
       url "https://drkllm.com/downloads/releases/drkllm-code-darwin-x64.tar.gz"
-      sha256 "a333a45cbebcffed8425974bdb5150aa8f2506d4e784c2ea1f4f81de357b3afc"
+      sha256 "5dda8fb7f349ee540eed6cceed24abe5bcc2b25249b75ff179757d84c68de03a"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel?
       url "https://drkllm.com/downloads/releases/drkllm-code-linux-x64.tar.gz"
-      sha256 "fdebf20e4124948ecd7a121daa5f6edb16899ac25cc59c7684afd6da5ce38abd"
+      sha256 "eda740e4ff03004d9bb64ac993277c9bad212baab0ffb7b790d068878f141ea3"
     end
   end
 
@@ -29,6 +29,6 @@ class Drkllm < Formula
   end
 
   test do
-    assert_match "2.7.2", shell_output("#{bin}/drk --version")
+    assert_match "2.7.3", shell_output("#{bin}/drk --version")
   end
 end

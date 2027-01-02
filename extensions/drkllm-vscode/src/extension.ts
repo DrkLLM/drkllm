@@ -1,3 +1,4 @@
+import os from "node:os";
 import * as vscode from "vscode";
 import { openDrkAgentTerminal, sendActiveFileOrSelectionToDrk } from "./agentTerminal";
 import { AuthManager } from "./auth";
@@ -85,6 +86,90 @@ export async function activate(context: vscode.ExtensionContext): Promise<void> 
     }),
     vscode.commands.registerCommand("drkllm.openTopUp", openTopUp),
     vscode.commands.registerCommand("drkllm.configureExternalAgents", runExternalSync),
+    vscode.commands.registerCommand("drkllm.backupToCloud", async () => {
+      const apiKey = auth.getApiKey();
+      if (!apiKey) {
+        vscode.window.showWarningMessage("Sign in to DRKLLM first to back up your chat logs and config.");
+        return;
+      }
+      const cfg = vscode.workspace.getConfiguration("drkllm");
+      const safeConfig: Record<string, unknown> = {
+        defaultModel: cfg.get<string>("defaultModel", DEFAULT_MODEL_ID),
+        specialistMode: cfg.get<string>("specialistMode", "default"),
+        inlineCompletionsEnabled: cfg.get<boolean>("inlineCompletions.enabled", true),
+        apiBaseUrl: cfg.get<string>("apiBaseUrl", "https://api.drkllm.com")
+      };
+      const turns = chatProvider.getExportableTurns();
+      try {
+        const res = await client.pushCloudBackup(apiKey, {
+          backup_key: `vscode:${os.hostname()}`.slice(0, 128),
+          app_kind: "DRKLLM_VSCODE",
+          app_label: "VS Code",
+          app_version: "1.2.0",
+          device_label: `${os.hostname()} (${process.platform}/${process.arch})`,
+          config: safeConfig,
+          sessions: turns.length
+            ? [
+                {
+                  external_session_id: `vscode-chat-${os.hostname()}`,
+                  title: turns.find(t => t.role === "user")?.content.slice(0, 64) || "VS Code Chat",
+                  model_slug: cfg.get<string>("defaultModel", DEFAULT_MODEL_ID),
+                  source_client: "DRKLLM_VSCODE",
+                  source_label: "VS Code",
+                  messages: turns
+                }
+              ]
+            : []
+        });
+        vscode.window.showInformationMessage(
+          `DRKLLM encrypted backup saved (${res.backup.session_count} chat(s), ${res.backup.message_count} messages + safe config).`
+        );
+      } catch (err) {
+        vscode.window.showErrorMessage(`Backup failed: ${err instanceof Error ? err.message : String(err)}`);
+      }
+    }),
+    vscode.commands.registerCommand("drkllm.restoreFromCloud", async () => {
+      const apiKey = auth.getApiKey();
+      if (!apiKey) {
+        vscode.window.showWarningMessage("Sign in to DRKLLM first to restore a cloud backup.");
+        return;
+      }
+      try {
+        const { backups } = await client.listCloudBackups(apiKey);
+        if (!backups.length) {
+          vscode.window.showInformationMessage("No encrypted backups found on your drkllm.com account.");
+          return;
+        }
+        const picked = await vscode.window.showQuickPick(
+          backups.map(b => ({
+            label: `${b.app_label} · v${b.app_version}`,
+            description: `${b.session_count} chats · ${b.message_count} msgs · ${b.updated_at.slice(0, 16)}`,
+            id: b.id
+          })),
+          { title: "DRKLLM — Select Encrypted Backup to Restore" }
+        );
+        if (!picked) return;
+        const detail = await client.pullCloudBackup(apiKey, picked.id);
+        const cfg = vscode.workspace.getConfiguration("drkllm");
+        if (typeof detail.config.defaultModel === "string") {
+          await cfg.update("defaultModel", detail.config.defaultModel, vscode.ConfigurationTarget.Global);
+        }
+        if (typeof detail.config.specialistMode === "string") {
+          await cfg.update("specialistMode", detail.config.specialistMode, vscode.ConfigurationTarget.Global);
+        }
+        if (typeof detail.config.inlineCompletionsEnabled === "boolean") {
+          await cfg.update("inlineCompletions.enabled", detail.config.inlineCompletionsEnabled, vscode.ConfigurationTarget.Global);
+        }
+        const firstSession = detail.sessions[0];
+        if (firstSession?.messages.length) {
+          chatProvider.restoreTurns(firstSession.messages);
+          await vscode.commands.executeCommand("drkllm.chatView.focus");
+        }
+        vscode.window.showInformationMessage(`Restored backup from ${detail.backup.app_label}.`);
+      } catch (err) {
+        vscode.window.showErrorMessage(`Restore failed: ${err instanceof Error ? err.message : String(err)}`);
+      }
+    }),
     vscode.commands.registerCommand("drkllm.openAgentTerminal", async () => {
       await openDrkAgentTerminal(context, auth, false);
     }),

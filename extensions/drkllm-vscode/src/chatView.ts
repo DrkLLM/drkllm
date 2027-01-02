@@ -79,6 +79,27 @@ export class DrkllmChatViewProvider implements vscode.WebviewViewProvider {
     this.pushState();
   }
 
+  public getExportableTurns(): Array<{ id: string; role: "user" | "assistant"; content: string; thinking?: string; modelSlug?: string }> {
+    return this.turns.map(t => ({
+      id: t.id,
+      role: t.role,
+      content: t.content,
+      ...(t.reasoning ? { thinking: t.reasoning } : {}),
+      ...(t.model ? { modelSlug: t.model } : {})
+    }));
+  }
+
+  public restoreTurns(turns: Array<{ id?: string; role: "user" | "assistant"; content: string; thinking?: string; modelSlug?: string }>): void {
+    this.turns = turns.map((t, idx) => ({
+      id: t.id || `restored-${idx}`,
+      role: t.role,
+      content: t.content,
+      ...(t.thinking ? { reasoning: t.thinking } : {}),
+      ...(t.modelSlug ? { model: t.modelSlug } : {})
+    }));
+    this.pushState();
+  }
+
   private getActiveEditorSnapshot(): EditorContextSnapshot | undefined {
     const editor = vscode.window.activeTextEditor;
     if (!editor) return undefined;

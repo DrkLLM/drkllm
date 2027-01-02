@@ -4,8 +4,8 @@
 
 <p align="center">
   <a href="https://drkllm.com"><img src="https://img.shields.io/badge/Platform-drkllm.com-7C3AED?style=flat-square&amp;labelColor=09090B" alt="Platform" /></a>
-  <a href="https://github.com/DrkLLM/drkllm/releases/tag/v2.7.2"><img src="https://img.shields.io/badge/Studio_%26_CLI-v2.7.2-22D3EE?style=flat-square&amp;labelColor=09090B" alt="Studio and CLI v2.7.2" /></a>
-  <a href="https://drkllm.com/downloads/releases/drkllm-vscode-latest.vsix"><img src="https://img.shields.io/badge/VS_Code_%C2%B7_Cursor-v1.1.0-E11D48?style=flat-square&amp;labelColor=09090B" alt="VS Code and Cursor v1.1.0" /></a>
+  <a href="https://github.com/DrkLLM/drkllm/releases/tag/v2.7.3"><img src="https://img.shields.io/badge/Studio_%26_CLI-v2.7.3-22D3EE?style=flat-square&amp;labelColor=09090B" alt="Studio and CLI v2.7.3" /></a>
+  <a href="https://drkllm.com/downloads/releases/drkllm-vscode-latest.vsix"><img src="https://img.shields.io/badge/VS_Code_%C2%B7_Cursor-v1.2.0-E11D48?style=flat-square&amp;labelColor=09090B" alt="VS Code and Cursor v1.2.0" /></a>
   <a href="https://github.com/DrkLLM/drkllm/actions/workflows/ci.yml"><img src="https://github.com/DrkLLM/drkllm/actions/workflows/ci.yml/badge.svg?style=flat-square" alt="CI" /></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-10B981?style=flat-square&amp;labelColor=09090B" alt="MIT License" /></a>
   <a href="https://x.com/drkllmcom"><img src="https://img.shields.io/badge/X-@drkllmcom-FFFFFF?style=flat-square&amp;logo=x&amp;logoColor=FFFFFF&amp;labelColor=09090B" alt="X @drkllmcom" /></a>
@@ -15,7 +15,7 @@
 
 <p align="center">
   <a href="https://drkllm.com"><strong>Website</strong></a> ·
-  <a href="https://drkllm.com/indir"><strong>Download v2.7.2</strong></a> ·
+  <a href="https://drkllm.com/indir"><strong>Download v2.7.3</strong></a> ·
   <a href="https://drkllm.com/modeller">Model Catalog (69+)</a> ·
   <a href="https://drkllm.com/panel">Session Panel</a> ·
   <a href="https://drkllm.com/downloads/releases/SHA256SUMS.txt">SHA-256 Checksums</a> ·
@@ -32,10 +32,10 @@
 
 | Surface | Version | Highlights |
 | --- | --- | --- |
-| **DRKLLM Studio** (macOS Apple Silicon) | `v2.7.2` | Apple Developer ID signed &amp; notarized `.app`, `127.0.0.1` loopback sidecar, 1-click auto-updater, zero-prompt lazy macOS TCC permissions, and embedded **Screen &amp; Voice Control (`🎙 Ekran &amp; Ses` / `/ekran`)** with on-device `tr-TR` / `en-US` speech, Turkish voice stop words (`dur`, `durdur`, `iptal`, `vazgeç`), and an **active-only cursor indicator**. |
-| **DRKLLM Code (`drk` CLI &amp; TUI)** | `v2.7.2` | Single-binary terminal coding agent for macOS (`arm64`/`x64`), Linux (`x64`), and Windows (`x64`). Streaming diffs, tool calling, reasoning blocks, and custom OpenAI-compatible endpoints (Ollama / LM Studio optional). |
-| **DRKLLM IDE Extension** (VS Code, Cursor, Windsurf) | `v1.1.0` | 43.8 KB `.vsix` with 2-way SSO via `~/.config/drkllm/auth.json`, streaming sidebar chat, **6 specialist cartridges** (`Uncensored Raw`, `Repo Surgeon`, `CyberSec Audit`, `Solidity/Web3`, `Quant`, `Shaders`), inline ghost-text autocomplete, Continue/Cline/Roo auto-sync, and built-in **`&gt;_ drk` terminal bridge** (`Cmd+Esc` / `Ctrl+Esc`). |
-| **`@drkllm/sdk` &amp; `/v1` Gateway** | `v2.7.2` | Zero-dependency ESM &amp; TypeScript SDK targeting `https://api.drkllm.com/v1`. SSE streaming, `reasoning_content`, tool calling, **1M context windows**, and **69+ uncensored &amp; specialist models** including `REA-Core`, `CyberSec-Vanguard`, `CyberMaster-Unlimited`, `ChainArchitect-Pro`, `FlagHunter-CTF`, and `DeepSeek V4.1 Flash 1214 Uncensored`. |
+| **DRKLLM Studio** (macOS Apple Silicon) | `v2.7.3` | Apple Developer ID signed &amp; notarized `.app`, `127.0.0.1` loopback sidecar, 1-click auto-updater, encrypted message/config cloud backups (`/yedekle`), full browser data import (`/tarayici-aktar`), **direct App-Store-free iOS &amp; Android mobile installer (`/ios-kur` / `/mobil-kur`)**, and embedded **Screen &amp; Voice Control (`🎙 Ekran &amp; Ses` / `/ekran`)**. |
+| **DRKLLM Code (`drk` CLI &amp; TUI)** | `v2.7.3` | Single-binary terminal coding agent for macOS (`arm64`/`x64`), Linux (`x64`), and Windows (`x64`). Streaming diffs, tool calling, reasoning blocks, and direct mobile installer (`drk mobile install-ios` / `install-android`). |
+| **DRKLLM IDE Extension** (VS Code, Cursor, Windsurf) | `v1.2.0` | 44.8 KB `.vsix` with 2-way SSO via `~/.config/drkllm/auth.json`, streaming sidebar chat, encrypted cloud backup/restore, **6 specialist cartridges**, inline ghost-text autocomplete, Continue/Cline/Roo auto-sync, and built-in **`&gt;_ drk` terminal bridge** (`Cmd+Esc` / `Ctrl+Esc`). |
+| **`@drkllm/sdk` &amp; `/v1` Gateway** | `v2.7.3` | Zero-dependency ESM &amp; TypeScript SDK targeting `https://api.drkllm.com/v1`. SSE streaming, `reasoning_content`, tool calling, **1M context windows**, and **69+ uncensored &amp; specialist models** including `REA-Core`, `CryptoTraderV9.7`, `CyberSec-Vanguard`, `CyberMaster-Unlimited`, `ChainArchitect-Pro`, `FlagHunter-CTF`, and `DeepSeek V4.1 Flash 1214 Uncensored`. |
 
 <p align="center">
   <img src="docs/assets/studio-hero.png" alt="DRKLLM Studio macOS" width="100%" />
@@ -74,7 +74,7 @@ brew install DrkLLM/tap/drkllm
 brew install --cask DrkLLM/tap/drkllm-studio
 ```
 
-### VS Code / Cursor / Windsurf Extension (`v1.1.0`)
+### VS Code / Cursor / Windsurf Extension (`v1.2.0`)
 
 **VS Code:**
 ```bash
@@ -119,19 +119,21 @@ for await (const ev of client.streamChatCompletions({
 }
 ```
 
-## v2.7.2 &amp; VS Code v1.1.0 Direct Downloads &amp; SHA-256
+## v2.7.3, Mobile v2.7.3 &amp; VS Code v1.2.0 Direct Downloads &amp; SHA-256
 
 | Package | Size | SHA-256 |
 | --- | --- | --- |
-| [DRKLLM-Studio-darwin-arm64.dmg](https://drkllm.com/downloads/releases/DRKLLM-Studio-darwin-arm64.dmg) | 277.8 MB | `5703202d5c2e027f239c33d5219cd3af84b7456a74f9969758f3af3f39f219a9` |
-| [DRKLLM-Studio-darwin-arm64.zip](https://drkllm.com/downloads/releases/DRKLLM-Studio-darwin-arm64.zip) | 281.3 MB | `9c940ccae841485b002cfc3ec52161706b14609f2ef2be6a1adb7c7b73e813a3` |
-| [DRKLLM-Studio-darwin-arm64.tar.gz](https://drkllm.com/downloads/releases/DRKLLM-Studio-darwin-arm64.tar.gz) | 275.2 MB | `48edccdaa0b0c73639ec99bc415c088c8cb573b6719c983adb8a4fb7839e6d20` |
-| [drkllm-code-darwin-arm64.tar.gz](https://drkllm.com/downloads/releases/drkllm-code-darwin-arm64.tar.gz) | 111.8 MB | `f2a3fd2ea5735d3812133a0923e78795b5df56fe37762e9ab47b90fa73ba7697` |
-| [drkllm-code-darwin-x64.tar.gz](https://drkllm.com/downloads/releases/drkllm-code-darwin-x64.tar.gz) | 113.6 MB | `a333a45cbebcffed8425974bdb5150aa8f2506d4e784c2ea1f4f81de357b3afc` |
-| [drkllm-code-linux-x64.tar.gz](https://drkllm.com/downloads/releases/drkllm-code-linux-x64.tar.gz) | 127.6 MB | `fdebf20e4124948ecd7a121daa5f6edb16899ac25cc59c7684afd6da5ce38abd` |
-| [drkllm-code-win32-x64.zip](https://drkllm.com/downloads/releases/drkllm-code-win32-x64.zip) | 128.0 MB | `b280c4303ec687d1fe1632f206b81963f9ccbfcbae75417ea40402ec3054957c` |
-| [drkllm-vscode-1.1.0.vsix](https://drkllm.com/downloads/releases/drkllm-vscode-1.1.0.vsix) | 43.8 KB | `8b525c93f60f781b4c5beec31176fcdaa68761967134c64c951803d93f156076` |
-| [drkllm-vscode-latest.vsix](https://drkllm.com/downloads/releases/drkllm-vscode-latest.vsix) | 43.8 KB | `8b525c93f60f781b4c5beec31176fcdaa68761967134c64c951803d93f156076` |
+| [DRKLLM-Studio-darwin-arm64.dmg](https://drkllm.com/downloads/releases/DRKLLM-Studio-darwin-arm64.dmg) | 277.9 MB | `b3c6e6ac3e8c8534cbfc4e4f430416ae9b0bc57c7f1d5565d83f66924ff95719` |
+| [DRKLLM-Studio-darwin-arm64.zip](https://drkllm.com/downloads/releases/DRKLLM-Studio-darwin-arm64.zip) | 281.4 MB | `fae8dfcd63a29a4e5631155a6fecc049470c1ac4a94e9a09776f77e53646cd4e` |
+| [DRKLLM-Studio-darwin-arm64.tar.gz](https://drkllm.com/downloads/releases/DRKLLM-Studio-darwin-arm64.tar.gz) | 275.3 MB | `18b1958beb03219158a206cd8a969b5d3651a56445afd4f5fa40248c5bbe30b5` |
+| [drkllm-code-darwin-arm64.tar.gz](https://drkllm.com/downloads/releases/drkllm-code-darwin-arm64.tar.gz) | 111.9 MB | `40769a4373b68dfa3dd173c72a872feff6523f481dfdc7d38f7c0311479b7f10` |
+| [drkllm-code-darwin-x64.tar.gz](https://drkllm.com/downloads/releases/drkllm-code-darwin-x64.tar.gz) | 113.6 MB | `5dda8fb7f349ee540eed6cceed24abe5bcc2b25249b75ff179757d84c68de03a` |
+| [drkllm-code-linux-x64.tar.gz](https://drkllm.com/downloads/releases/drkllm-code-linux-x64.tar.gz) | 127.7 MB | `eda740e4ff03004d9bb64ac993277c9bad212baab0ffb7b790d068878f141ea3` |
+| [drkllm-code-win32-x64.zip](https://drkllm.com/downloads/releases/drkllm-code-win32-x64.zip) | 128.0 MB | `5124c536c99e5feac1aabf96dab3a77a1d4c5aa1f0d88f32b4a200ab74f3ac9e` |
+| [DRKLLM-Mobile-ios-arm64.ipa](https://drkllm.com/downloads/releases/DRKLLM-Mobile-ios-arm64.ipa) | 35.0 MB | `fae21ef27768caadd59ff94a50a7eec56b0acbccb542c8ea34668cd419ddcd9e` |
+| [DRKLLM-Mobile-android.apk](https://drkllm.com/downloads/releases/DRKLLM-Mobile-android.apk) | 70.3 MB | `95963122a3982fa07465d820ea7492aa5ada92f9a3d61f0368c2f6e42f5f3f9c` |
+| [drkllm-vscode-1.2.0.vsix](https://drkllm.com/downloads/releases/drkllm-vscode-1.2.0.vsix) | 44.8 KB | `adef0efc76fccbb56307cf2d17a840c8e99faa4c1fa58886fd66c2127e5e7b9d` |
+| [drkllm-vscode-latest.vsix](https://drkllm.com/downloads/releases/drkllm-vscode-latest.vsix) | 44.8 KB | `adef0efc76fccbb56307cf2d17a840c8e99faa4c1fa58886fd66c2127e5e7b9d` |
 
 Verify locally:
 ```bash
@@ -141,13 +143,13 @@ shasum -a 256 -c SHA256SUMS.txt
 ## Repositories &amp; Layout
 
 - [DrkLLM/drkllm](https://github.com/DrkLLM/drkllm) — Main portal, installers, SHA-256 manifest, docs &amp; Profile README
-- [DrkLLM/drkllm-vscode](https://github.com/DrkLLM/drkllm-vscode) — VS Code / Cursor / Windsurf Extension (`v1.1.0`)
+- [DrkLLM/drkllm-vscode](https://github.com/DrkLLM/drkllm-vscode) — VS Code / Cursor / Windsurf Extension (`v1.2.0`)
 - [DrkLLM/drkllm-sdk](https://github.com/DrkLLM/drkllm-sdk) — Zero-dependency `@drkllm/sdk` (ESM + TypeScript definitions + tests)
 - [DrkLLM/homebrew-tap](https://github.com/DrkLLM/homebrew-tap) — Official Homebrew Tap (`DrkLLM/tap/drkllm` &amp; `drkllm-studio`)
 - `packages/npm-drkllm/` — SHA-256 verified npm/npx launcher (`drkllm`)
 - `extensions/drkllm-vscode/` — Monorepo copy of the IDE extension source
 - `install.sh` / `install.ps1` — Cross-platform single-line installers
-- `SHA256SUMS.txt` — Canonical `v2.7.2` + VS Code `v1.1.0` checksum manifest
+- `SHA256SUMS.txt` — Canonical `v2.7.3` + Mobile `v2.7.3` + VS Code `v1.2.0` checksum manifest
 - `docs/assets/` — Profile SVG header, showcase visuals &amp; brand avatar
 
 ---
@@ -156,7 +158,9 @@ shasum -a 256 -c SHA256SUMS.txt
 
 ## Özellikler (Türkçe)
 
-- **Tek motor, üç arayüz:** Apple Developer ID imzalı ve noter onaylı macOS **DRKLLM Studio** masaüstü uygulaması (`127.0.0.1` loopback sidecar), macOS/Linux/Windows için tek ikili **DRKLLM Code (`drk`)** terminal ajanı ve **VS Code / Cursor / Windsurf Eklentisi (`v1.1.0`)**.
+- **Tek motor, dört arayüz:** Apple Developer ID imzalı ve noter onaylı macOS **DRKLLM Studio** masaüstü uygulaması, macOS/Linux/Windows için tek ikili **DRKLLM Code (`drk`)** terminal ajanı, **DRKLLM Mobile (iOS/Android `v2.7.3`)** ve **VS Code / Cursor / Windsurf Eklentisi (`v1.2.0`)**.
+- **Şifreli Yedekleme &amp; Doğrudan Mobil Kurulum (`v2.7.3`):** Tüm mesaj logları ve güvenli ayarlar AES-256-GCM ile `drkllm.com` oturumuna yedeklenir (`/yedekle`); masaüstü ajanı (`DRKLLM Studio` `/ios-kur` veya `drk mobile install-ios`) bağlı iPhone/iPad ve Android cihazlara uygulamayı market gerektirmeden doğrudan imzalayıp kurar.
+- **Eksiksiz İç Tarayıcı Aktarımı:** Oturumlar, geçmiş ve yer imleri (Chromium/Firefox/Safari) birbirinden bağımsız yerel olarak içe aktarılır (`/tarayici-aktar`), buluta asla yüklenmez.
 - **Dahili Ekran &amp; Ses Kontrolü (`🎙 Ekran &amp; Ses` / `/ekran`):** Ayrı yardımcı uygulama olmadan tek paket içinde Türkçe (`tr-TR`) ve İngilizce sesli komut, doğal macOS izin istemleri ve yalnızca aktifken görünen imleç göstergesi.
 - **69+ sansürsüz ve uzman model:** `REA-Core`, `CyberSec-Vanguard`, `CyberMaster-Unlimited`, `ChainArchitect-Pro`, `FlagHunter-CTF` ve varsayılan `DeepSeek V4.1 Flash 1214 Uncensored`.
 - **Bulut &amp; Cihaz Sohbetleri (Çift Yönlü Senkronizasyon):** DRKLLM Studio (`☁ Bulut` / `/bulut`) yerel sohbetlerinizi hesabınızla AES-256-GCM şifreli eşitler; istediğiniz zaman [drkllm.com/panel](https://drkllm.com/panel?tab=cloud-chats) üzerinden buluttan görüntüleyip devam ettirebilirsiniz.

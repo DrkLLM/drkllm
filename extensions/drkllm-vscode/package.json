@@ -2,7 +2,7 @@
   "name": "uncensored-ai-drkllm-connector",
   "displayName": "Uncensored AI Models & Coding Agent | drkllm.com Connector",
   "description": "1-click auth to 69+ Uncensored AI & Coding Models (Abliterated Qwen, DeepSeek, GLM, CyberSec, Solidity, Quant) — streaming sidebar chat, code edits, inline ghost-text autocomplete & Continue/Cline auto-sync.",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "publisher": "drkllm",
   "license": "MIT",
   "icon": "media/icon.png",
@@ -115,6 +115,16 @@
         "command": "drkllm.configureExternalAgents",
         "title": "DRKLLM: Auto-Configure Continue / Cline / Roo Code",
         "icon": "$(plug)"
+      },
+      {
+        "command": "drkllm.backupToCloud",
+        "title": "DRKLLM: Encrypt & Backup Chat Logs + Config to drkllm.com",
+        "icon": "$(cloud-upload)"
+      },
+      {
+        "command": "drkllm.restoreFromCloud",
+        "title": "DRKLLM: Restore Encrypted Backup from drkllm.com",
+        "icon": "$(cloud-download)"
       },
       {
         "command": "drkllm.openTopUp",
